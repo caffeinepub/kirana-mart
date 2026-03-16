@@ -1,0 +1,79 @@
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0.98 0.005 95;
+    --foreground: 0.18 0.025 250;
+    --card: 0.99 0.003 95;
+    --card-foreground: 0.18 0.025 250;
+    --popover: 0.99 0.003 95;
+    --popover-foreground: 0.18 0.025 250;
+    --primary: 0.52 0.165 148;
+    --primary-foreground: 0.99 0.003 95;
+    --secondary: 0.94 0.04 148;
+    --secondary-foreground: 0.35 0.1 148;
+    --muted: 0.94 0.015 120;
+    --muted-foreground: 0.52 0.04 148;
+    --accent: 0.92 0.06 148;
+    --accent-foreground: 0.35 0.1 148;
+    --destructive: 0.55 0.22 25;
+    --destructive-foreground: 0.99 0.003 95;
+    --border: 0.88 0.04 148;
+    --input: 0.9 0.04 148;
+    --ring: 0.52 0.165 148;
+    --radius: 0.625rem;
+    --chart-1: 0.52 0.165 148;
+    --chart-2: 0.65 0.15 60;
+    --chart-3: 0.55 0.17 265;
+    --chart-4: 0.7 0.14 30;
+    --chart-5: 0.6 0.12 200;
+    --sidebar: 0.16 0.05 148;
+    --sidebar-foreground: 0.92 0.04 148;
+    --sidebar-primary: 0.52 0.165 148;
+    --sidebar-primary-foreground: 0.99 0.003 95;
+    --sidebar-accent: 0.22 0.07 148;
+    --sidebar-accent-foreground: 0.92 0.04 148;
+    --sidebar-border: 0.25 0.07 148;
+    --sidebar-ring: 0.52 0.165 148;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Plus Jakarta Sans", sans-serif;
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: "Bricolage Grotesque", sans-serif;
+  }
+}
+
+@layer utilities {
+  .rupee-amount {
+    color: oklch(0.45 0.17 148);
+    font-weight: 600;
+  }
+  .hero-gradient {
+    background: linear-gradient(
+      135deg,
+      oklch(0.22 0.07 148) 0%,
+      oklch(0.16 0.05 148) 50%,
+      oklch(0.2 0.08 160) 100%
+    );
+  }
+  .card-hover {
+    @apply transition-all duration-200 hover:shadow-md hover:-translate-y-0.5;
+  }
+}
